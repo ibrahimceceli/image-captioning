@@ -266,7 +266,7 @@ Rewrites `results/val_table.md` and `results/val_table.csv`. The "consistency ch
 python -m app.app
 ```
 
-Models 1–3 work in the demo when their checkpoints are at the paths above. The BLIP box loads the not fine-tuned model from Hugging Face by default; to show the fine-tuned model, set the BLIP `model_id` in `app/config.yaml` to `checkpoints/model4_blip/best` and update its label.
+Models 1–3 work in the demo when their checkpoints are at the paths above. The BLIP box loads the fine-tuned model from `checkpoints/model4_blip/best`. To show the not fine-tuned model, set the BLIP `model_id` in `app/config.yaml` to `Salesforce/blip-image-captioning-base` (downloaded from Hugging Face) and update its label. On first run torchvision downloads the ResNet50 ImageNet weights (~100 MB) once.
 
 ### 8. Model 3 and BLIP
 

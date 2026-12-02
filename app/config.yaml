@@ -29,8 +29,8 @@ models:
     attention: true
 
   - key: blip
-    label: "Model 4 · BLIP (fine-tune edilmeden)"
+    label: "Model 4 · BLIP (fine-tune'lu)"
     kind: blip
-    # Fine-tune sonrası: checkpoints/model4_blip/best (etiketi de güncelleyin)
-    model_id: Salesforce/blip-image-captioning-base
+    # Hazır model için: Salesforce/blip-image-captioning-base (etiketi de güncelleyin)
+    model_id: checkpoints/model4_blip/best
     attention: false

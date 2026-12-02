@@ -267,7 +267,7 @@ python -m src.results_table
 python -m app.app
 ```
 
-Model 1–3 checkpoint'leri yukarıdaki yollardaysa demoda çalışır. BLIP kutusu varsayılan olarak fine-tune edilmemiş modeli Hugging Face'ten yükler; fine-tune'lu modeli göstermek için `app/config.yaml` içindeki BLIP `model_id` alanını `checkpoints/model4_blip/best` yapın ve etiketi güncelleyin.
+Model 1–3 checkpoint'leri yukarıdaki yollardaysa demoda çalışır. BLIP kutusu fine-tune'lu modeli `checkpoints/model4_blip/best` klasöründen yükler. Fine-tune edilmemiş modeli göstermek için `app/config.yaml` içindeki BLIP `model_id` alanını `Salesforce/blip-image-captioning-base` yapın (Hugging Face'ten iner) ve etiketi güncelleyin. İlk çalıştırmada torchvision, ResNet50'nin ImageNet ağırlıklarını (~100 MB) internetten bir kez indirir.
 
 ### 8. Model 3 ve BLIP
 
